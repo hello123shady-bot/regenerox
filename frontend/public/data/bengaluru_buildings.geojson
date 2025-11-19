@@ -1,0 +1,37 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": "b1", "name": "Building A", "usageIntensity": 1.2 },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [77.5946,12.9726],
+            [77.5948,12.9726],
+            [77.5948,12.9724],
+            [77.5946,12.9724],
+            [77.5946,12.9726]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "b2", "name": "Building B", "usageIntensity": 0.8 },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [77.5956,12.9716],
+            [77.5958,12.9716],
+            [77.5958,12.9714],
+            [77.5956,12.9714],
+            [77.5956,12.9716]
+          ]
+        ]
+      }
+    }
+  ]
+}
